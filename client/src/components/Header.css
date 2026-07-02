@@ -1,0 +1,13 @@
+/* App.css */
+.header {
+    background: linear-gradient(90deg, #ff5f7a, #aaa7a7); /* A colorful gradient background */
+  color: white; /* Text color */
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Center the items vertically */
+  padding: 1rem; /* Add padding */
+  border-bottom: 3px solid pink; /* Add a pink bottom border */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+  font-family: 'Arial', sans-serif; /* Set a font */
+  }
+  
